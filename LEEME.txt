@@ -1,0 +1,9 @@
+ASVAB — Mi agenda | edición independiente
+
+Windows/macOS: el archivo ASVAB-Offline.html se abre directamente en un navegador, sin instalar nada y sin Internet. Conserva el archivo en la misma ruta; el navegador guarda el progreso localmente. Exporta una copia JSON regularmente. No uses navegación privada.
+
+iPhone: para instalar la aplicación en la pantalla de inicio, publica los archivos de esta carpeta (index.html, sw.js, manifest.webmanifest y favicon.svg) en un alojamiento estático HTTPS que controles. No se necesita backend, ChatGPT ni cuenta de usuario en la aplicación. Abre la URL con Safari, elige Compartir > Añadir a pantalla de inicio, abre la app instalada con Internet una vez y espera “Offline listo”. Después puede abrirse sin Internet mientras el navegador conserve los recursos. Los datos viven exclusivamente en cada navegador; no hay sincronización automática. En iOS, la vista previa de un HTML descargado puede bloquear JavaScript y no permite garantizar el guardado persistente, por eso se recomienda la variante PWA.
+
+Transferencia: en la agenda original pulsa Exportar apuntes y guarda el .md. En la nueva, pulsa Importar progreso y selecciona ese archivo. Revisa el aviso de reemplazo de temas coincidentes. En la versión independiente usa Copia de seguridad para guardar un JSON e Importar progreso para llevarlo a otro dispositivo. Exportar apuntes sigue creando un Markdown legible.
+
+No borres los datos de Safari ni cambies de navegador sin una copia. Si iOS elimina los recursos offline por falta de espacio, necesitarás abrir la URL otra vez con Internet. Esta versión no contiene ni contacta servicios de ChatGPT.
